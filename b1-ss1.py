@@ -1,0 +1,30 @@
+import random
+
+ten = input("Nhap ten benh nhan: ")
+gioi_tinh = input("Nhap gioi tinh: ")
+nam_sinh = int(input("Nhap nam sinh: "))
+so_dien_thoai = input("Nhap so dien thoai: ")
+email = input("Nhap email: ")
+trieu_chung = input("Nhap trieu chung: ")
+chi_phi_kham = float(input("Nhap chi phi kham: "))
+
+ma_benh_nhan = "BN" + str(nam_sinh) + str(random.randint(100, 999))
+
+print("\n===== THE BENH NHAN =====")
+print("Ma benh nhan:", ma_benh_nhan)
+print("Ten:", ten)
+print("Gioi tinh:", gioi_tinh)
+print("Nam sinh:", nam_sinh)
+print("So dien thoai:", so_dien_thoai)
+print("Email:", email)
+print("Trieu chung:", trieu_chung)
+print("Chi phi kham:", chi_phi_kham)
+
+print("\n===== KIEU DU LIEU =====")
+print(type(ten))
+print(type(gioi_tinh))
+print(type(nam_sinh))
+print(type(so_dien_thoai))
+print(type(email))
+print(type(trieu_chung))
+print(type(chi_phi_kham))
